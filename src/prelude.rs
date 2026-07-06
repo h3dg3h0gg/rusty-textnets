@@ -17,4 +17,6 @@ pub use crate::network::{
     Normalizer, ProjectedTextnet, TERM, Textnet, TextnetOptions, bipartite_rank, disparity_filter,
     giant_component, matrix_from_tidy_text, textual_spanning,
 };
-pub use crate::{load_corpus, load_textnet, savefig};
+#[cfg(feature = "persistence")]
+pub use crate::{load_corpus, load_textnet};
+pub use crate::savefig;

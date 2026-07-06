@@ -39,6 +39,7 @@ pub enum NetworkError {
     #[error("file '{}' does not exist", .0.display())]
     FileNotFound(PathBuf),
     /// A database error while loading or saving.
+    #[cfg(feature = "persistence")]
     #[error("database error")]
     Sqlite(#[from] rusqlite::Error),
     /// The `doc_attrs` entry of a save file could not be parsed.
@@ -715,6 +716,7 @@ impl Textnet {
     /// # Errors
     ///
     /// Returns [`NetworkError::Sqlite`] if the file cannot be written.
+    #[cfg(feature = "persistence")]
     pub fn save(&self, target: impl AsRef<Path>) -> Result<(), NetworkError> {
         let mut conn = rusqlite::Connection::open(target.as_ref())?;
         let m = self.m();
@@ -778,6 +780,7 @@ impl Textnet {
     /// [`NetworkError::Sqlite`] for malformed files (no cells are ever
     /// silently zeroed), and [`NetworkError::InvalidDocAttrs`] when the
     /// stored document attributes cannot be parsed.
+    #[cfg(feature = "persistence")]
     pub fn load(source: impl AsRef<Path>) -> Result<Self, NetworkError> {
         let source = source.as_ref();
         if !source.exists() {

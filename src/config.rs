@@ -11,7 +11,9 @@
 //! ```
 
 use std::collections::HashMap;
-use std::path::{Path, PathBuf};
+#[cfg(feature = "persistence")]
+use std::path::Path;
+use std::path::PathBuf;
 use std::sync::{PoisonError, RwLock};
 
 use rand::Rng;
@@ -27,6 +29,7 @@ pub enum ConfigError {
     #[error("file '{}' does not exist", .0.display())]
     FileNotFound(PathBuf),
     /// A database error while loading or saving.
+    #[cfg(feature = "persistence")]
     #[error("database error")]
     Sqlite(#[from] rusqlite::Error),
     /// The stored parameters are not valid JSON.
@@ -209,6 +212,7 @@ impl Params {
     /// # Errors
     ///
     /// Returns [`ConfigError::Sqlite`] if the file cannot be written.
+    #[cfg(feature = "persistence")]
     pub fn save(&self, target: impl AsRef<Path>) -> Result<(), ConfigError> {
         let conn = rusqlite::Connection::open(target.as_ref())?;
         conn.execute("CREATE TABLE IF NOT EXISTS params(data json)", [])?;
@@ -227,6 +231,7 @@ impl Params {
     /// (Python raises `FileNotFoundError`), [`ConfigError::Sqlite`] for
     /// database errors, and [`ConfigError::InvalidParams`] for a corrupt
     /// parameter document.
+    #[cfg(feature = "persistence")]
     pub fn load(&mut self, source: impl AsRef<Path>) -> Result<(), ConfigError> {
         let source = source.as_ref();
         if !source.exists() {

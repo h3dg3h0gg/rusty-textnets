@@ -68,6 +68,7 @@ pub use network::{
 /// # Errors
 ///
 /// See [`Corpus::load`].
+#[cfg(feature = "persistence")]
 pub fn load_corpus(source: impl AsRef<std::path::Path>) -> Result<Corpus, CorpusError> {
     Corpus::load(source)
 }
@@ -77,6 +78,7 @@ pub fn load_corpus(source: impl AsRef<std::path::Path>) -> Result<Corpus, Corpus
 /// # Errors
 ///
 /// See [`Textnet::load`].
+#[cfg(feature = "persistence")]
 pub fn load_textnet(source: impl AsRef<std::path::Path>) -> Result<Textnet, NetworkError> {
     Textnet::load(source)
 }

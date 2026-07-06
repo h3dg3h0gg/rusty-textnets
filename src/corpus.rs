@@ -119,6 +119,7 @@ pub enum CorpusError {
     #[error("no suitable document column")]
     NoDocumentColumn,
     /// A database error while loading or saving.
+    #[cfg(feature = "persistence")]
     #[error("database error")]
     Sqlite(#[from] rusqlite::Error),
     /// An invalid or unsupported language.
@@ -569,6 +570,7 @@ impl Corpus {
     ///
     /// Returns [`CorpusError::Sqlite`] for query errors, plus everything
     /// [`Corpus::from_records`] returns.
+    #[cfg(feature = "persistence")]
     pub fn from_sql(
         qry: &str,
         conn: &rusqlite::Connection,
@@ -686,6 +688,7 @@ impl Corpus {
     /// # Errors
     ///
     /// Returns [`CorpusError::Sqlite`] if the file cannot be written.
+    #[cfg(feature = "persistence")]
     pub fn save(&self, target: impl AsRef<Path>) -> Result<(), CorpusError> {
         let mut conn = rusqlite::Connection::open(target.as_ref())?;
         let tx = conn.transaction()?;
@@ -726,6 +729,7 @@ impl Corpus {
     /// [`CorpusError::NoDocumentColumn`] if it has no other column, and
     /// [`CorpusError::Sqlite`] for malformed corpus files (no rows are ever
     /// silently dropped).
+    #[cfg(feature = "persistence")]
     pub fn load(source: impl AsRef<Path>) -> Result<Self, CorpusError> {
         let source = source.as_ref();
         if !source.exists() {
@@ -821,13 +825,21 @@ impl Corpus {
                 }
                 doc
             };
-            let cores = std::thread::available_parallelism()
-                .map(std::num::NonZeroUsize::get)
-                .unwrap_or(1);
-            if cores > 1 && total >= cores {
-                use rayon::prelude::*;
-                normalized.par_iter().map(process).collect()
-            } else {
+            #[cfg(feature = "parallel")]
+            {
+                let cores = std::thread::available_parallelism()
+                    .map(std::num::NonZeroUsize::get)
+                    .unwrap_or(1);
+                if cores > 1 && total >= cores {
+                    use rayon::prelude::*;
+                    normalized.par_iter().map(process).collect()
+                } else {
+                    normalized.iter().map(process).collect()
+                }
+            }
+            #[cfg(not(feature = "parallel"))]
+            {
+                let _ = total;
                 normalized.iter().map(process).collect()
             }
             // `reporter` drops here → observer's `finish` fires.
@@ -1042,6 +1054,7 @@ const NA_TOKENS: [&str; 19] = [
 
 /// Convert a SQLite value to an optional string: `NULL` (and BLOBs) are
 /// missing values; numbers are rendered in decimal.
+#[cfg(feature = "persistence")]
 fn sql_value_to_string(v: rusqlite::types::Value) -> Option<String> {
     match v {
         rusqlite::types::Value::Null | rusqlite::types::Value::Blob(_) => None,
