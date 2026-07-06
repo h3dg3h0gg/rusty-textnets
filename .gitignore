@@ -1,0 +1,15 @@
+# Rust build artifacts
+/target
+
+# Reference Python implementation — kept locally for parity comparison,
+# not part of the port and not redistributed here.
+/textnets-reference
+
+# Local tooling / editor config
+/.claude
+.vscode/
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db

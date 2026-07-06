@@ -1,0 +1,5259 @@
+{
+ "spacy_tokens": {
+  "The Guardian": [
+   {
+    "text": "3:56",
+    "lemma": "3:56",
+    "pos": "NUM",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "am",
+    "lemma": "am",
+    "pos": "NOUN",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": ":",
+    "lemma": ":",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Man",
+    "lemma": "man",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Steps",
+    "lemma": "step",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "On",
+    "lemma": "on",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "to",
+    "lemma": "to",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "the",
+    "lemma": "the",
+    "pos": "DET",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Moon",
+    "lemma": "moon",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   }
+  ],
+  "New York Times": [
+   {
+    "text": "Men",
+    "lemma": "men",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Walk",
+    "lemma": "Walk",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "on",
+    "lemma": "on",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Moon",
+    "lemma": "Moon",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "--",
+    "lemma": "--",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Astronauts",
+    "lemma": "Astronauts",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Land",
+    "lemma": "Land",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "on",
+    "lemma": "on",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Plain",
+    "lemma": "Plain",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": ",",
+    "lemma": ",",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Collect",
+    "lemma": "Collect",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Rocks",
+    "lemma": "Rocks",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": ",",
+    "lemma": ",",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Plant",
+    "lemma": "Plant",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Flag",
+    "lemma": "Flag",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   }
+  ],
+  "Boston Globe": [
+   {
+    "text": "Man",
+    "lemma": "Man",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Walks",
+    "lemma": "Walks",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "on",
+    "lemma": "on",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Moon",
+    "lemma": "Moon",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   }
+  ],
+  "Houston Chronicle": [
+   {
+    "text": "Armstrong",
+    "lemma": "Armstrong",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "and",
+    "lemma": "and",
+    "pos": "CCONJ",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Aldrich",
+    "lemma": "Aldrich",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "\"",
+    "lemma": "\"",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": true,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Take",
+    "lemma": "take",
+    "pos": "VERB",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "One",
+    "lemma": "one",
+    "pos": "NUM",
+    "is_stop": true,
+    "like_num": true,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Small",
+    "lemma": "small",
+    "pos": "ADJ",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Step",
+    "lemma": "Step",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "for",
+    "lemma": "for",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Man",
+    "lemma": "man",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "\"",
+    "lemma": "\"",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": true,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "on",
+    "lemma": "on",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "the",
+    "lemma": "the",
+    "pos": "DET",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Moon",
+    "lemma": "moon",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   }
+  ],
+  "Washington Post": [
+   {
+    "text": "The",
+    "lemma": "the",
+    "pos": "DET",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Eagle",
+    "lemma": "Eagle",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Has",
+    "lemma": "have",
+    "pos": "AUX",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Landed",
+    "lemma": "Landed",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "--",
+    "lemma": "--",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Two",
+    "lemma": "two",
+    "pos": "NUM",
+    "is_stop": true,
+    "like_num": true,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Men",
+    "lemma": "Men",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Walk",
+    "lemma": "Walk",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "on",
+    "lemma": "on",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "the",
+    "lemma": "the",
+    "pos": "DET",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Moon",
+    "lemma": "moon",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   }
+  ],
+  "Chicago Tribune": [
+   {
+    "text": "Giant",
+    "lemma": "giant",
+    "pos": "ADJ",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Leap",
+    "lemma": "Leap",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "for",
+    "lemma": "for",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Mankind",
+    "lemma": "Mankind",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "--",
+    "lemma": "--",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Armstrong",
+    "lemma": "Armstrong",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Takes",
+    "lemma": "take",
+    "pos": "VERB",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "1st",
+    "lemma": "1st",
+    "pos": "ADJ",
+    "is_stop": false,
+    "like_num": true,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Step",
+    "lemma": "step",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "on",
+    "lemma": "on",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Moon",
+    "lemma": "moon",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   }
+  ],
+  "Los Angeles Times": [
+   {
+    "text": "Walk",
+    "lemma": "walk",
+    "pos": "VERB",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "on",
+    "lemma": "on",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Moon",
+    "lemma": "Moon",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "--",
+    "lemma": "--",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "That",
+    "lemma": "that",
+    "pos": "PRON",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "'s",
+    "lemma": "be",
+    "pos": "AUX",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "One",
+    "lemma": "one",
+    "pos": "NUM",
+    "is_stop": true,
+    "like_num": true,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Small",
+    "lemma": "Small",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Step",
+    "lemma": "Step",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "for",
+    "lemma": "for",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Man",
+    "lemma": "Man",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": ",",
+    "lemma": ",",
+    "pos": "PUNCT",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": true,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "One",
+    "lemma": "one",
+    "pos": "NUM",
+    "is_stop": true,
+    "like_num": true,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Giant",
+    "lemma": "Giant",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Leap",
+    "lemma": "Leap",
+    "pos": "PROPN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "for",
+    "lemma": "for",
+    "pos": "ADP",
+    "is_stop": true,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   },
+   {
+    "text": "Mankind",
+    "lemma": "mankind",
+    "pos": "NOUN",
+    "is_stop": false,
+    "like_num": false,
+    "is_punct": false,
+    "is_bracket": false,
+    "is_quote": false,
+    "like_url": false,
+    "like_email": false
+   }
+  ]
+ },
+ "tokenized": [
+  {
+   "label": "Boston Globe",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Boston Globe",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Boston Globe",
+   "term": "walks",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "armstrong",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "giant",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "leap",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "mankind",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "step",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "take",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "aldrich",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "armstrong",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "small",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "step",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "giant",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "leap",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "mankind",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "small",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "step",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "walk",
+   "n": 1,
+   "term_weight": 0.36797678529459443
+  },
+  {
+   "label": "New York Times",
+   "term": "astronauts",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "collect",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "flag",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "land",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "men",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "New York Times",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "New York Times",
+   "term": "plain",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "plant",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "rocks",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "walk",
+   "n": 1,
+   "term_weight": 0.36797678529459443
+  },
+  {
+   "label": "The Guardian",
+   "term": "3:56",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "The Guardian",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "The Guardian",
+   "term": "step",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Washington Post",
+   "term": "eagle",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "landed",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "men",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Washington Post",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Washington Post",
+   "term": "walk",
+   "n": 1,
+   "term_weight": 0.36797678529459443
+  }
+ ],
+ "tokenized_sum_n": 43,
+ "ngrams3": [
+  {
+   "label": "Boston Globe",
+   "term": "Man Walks on",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Boston Globe",
+   "term": "Walks on Moon",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "-- Armstrong Takes",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "1st Step on",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "Armstrong Takes 1st",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "Giant Leap for",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "Leap for Mankind",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "Mankind -- Armstrong",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "Step on Moon",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "Takes 1st Step",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "for Mankind --",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "\" Take One",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "\" on the",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "Aldrich \" Take",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "Armstrong and Aldrich",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "Man \" on",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "One Small Step",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "Small Step for",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "Step for Man",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "Take One Small",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "and Aldrich \"",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "for Man \"",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "on the Moon",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "'s One Small",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": ", One Giant",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "-- That 's",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "Giant Leap for",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "Leap for Mankind",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "Man , One",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "Moon -- That",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "One Giant Leap",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "One Small Step",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "Small Step for",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "Step for Man",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "That 's One",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "Walk on Moon",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "for Man ,",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "on Moon --",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "New York Times",
+   "term": ", Collect Rocks",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": ", Plant Flag",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "-- Astronauts Land",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "Astronauts Land on",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "Collect Rocks ,",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "Land on Plain",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "Men Walk on",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "New York Times",
+   "term": "Moon -- Astronauts",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "Plain , Collect",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "Rocks , Plant",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "Walk on Moon",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "New York Times",
+   "term": "on Moon --",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "New York Times",
+   "term": "on Plain ,",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "3:56 am :",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": ": Man Steps",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "Man Steps On",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "On to the",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "Steps On to",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "am : Man",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "to the Moon",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "-- Two Men",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "Eagle Has Landed",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "Has Landed --",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "Landed -- Two",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "Men Walk on",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Washington Post",
+   "term": "The Eagle Has",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "Two Men Walk",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "Walk on the",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "on the Moon",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  }
+ ],
+ "ngrams3_sum_n": 67,
+ "noun_phrases_sum_n": 27,
+ "noun_phrases": [
+  {
+   "label": "Boston Globe",
+   "term": "man walks",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Boston Globe",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "1st step",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "armstrong",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "mankind",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "aldrich",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "armstrong",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "one small step",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "the moon",
+   "n": 1,
+   "term_weight": 0.36797678529459443
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "mankind",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "one giant leap",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "one small step",
+   "n": 1,
+   "term_weight": 0.5440680443502757
+  },
+  {
+   "label": "New York Times",
+   "term": "astronauts land",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "collect rocks",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "men walk",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "New York Times",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.24303804868629444
+  },
+  {
+   "label": "New York Times",
+   "term": "plain",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "3:56 am",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "man steps",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "The Guardian",
+   "term": "the moon",
+   "n": 1,
+   "term_weight": 0.36797678529459443
+  },
+  {
+   "label": "Washington Post",
+   "term": "the eagle",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  },
+  {
+   "label": "Washington Post",
+   "term": "the moon",
+   "n": 1,
+   "term_weight": 0.36797678529459443
+  },
+  {
+   "label": "Washington Post",
+   "term": "two men walk",
+   "n": 1,
+   "term_weight": 0.8450980400142568
+  }
+ ],
+ "tokenized_sublinear_false": [
+  {
+   "label": "Boston Globe",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.08101268289543148
+  },
+  {
+   "label": "Boston Globe",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Boston Globe",
+   "term": "walks",
+   "n": 1,
+   "term_weight": 0.28169934667141894
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "armstrong",
+   "n": 1,
+   "term_weight": 0.07772400633575366
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "giant",
+   "n": 1,
+   "term_weight": 0.07772400633575366
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "leap",
+   "n": 1,
+   "term_weight": 0.07772400633575366
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "mankind",
+   "n": 1,
+   "term_weight": 0.07772400633575366
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "step",
+   "n": 1,
+   "term_weight": 0.034719721240899205
+  },
+  {
+   "label": "Chicago Tribune",
+   "term": "take",
+   "n": 1,
+   "term_weight": 0.1207282914306081
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "aldrich",
+   "n": 1,
+   "term_weight": 0.14084967333570947
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "armstrong",
+   "n": 1,
+   "term_weight": 0.09067800739171261
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.04050634144771574
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "small",
+   "n": 1,
+   "term_weight": 0.09067800739171261
+  },
+  {
+   "label": "Houston Chronicle",
+   "term": "step",
+   "n": 1,
+   "term_weight": 0.04050634144771574
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "giant",
+   "n": 1,
+   "term_weight": 0.06800850554378446
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "leap",
+   "n": 1,
+   "term_weight": 0.06800850554378446
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.030379756085786806
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "mankind",
+   "n": 1,
+   "term_weight": 0.06800850554378446
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "small",
+   "n": 1,
+   "term_weight": 0.06800850554378446
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "step",
+   "n": 1,
+   "term_weight": 0.030379756085786806
+  },
+  {
+   "label": "Los Angeles Times",
+   "term": "walk",
+   "n": 1,
+   "term_weight": 0.045997098161824304
+  },
+  {
+   "label": "New York Times",
+   "term": "astronauts",
+   "n": 1,
+   "term_weight": 0.08450980400142569
+  },
+  {
+   "label": "New York Times",
+   "term": "collect",
+   "n": 1,
+   "term_weight": 0.08450980400142569
+  },
+  {
+   "label": "New York Times",
+   "term": "flag",
+   "n": 1,
+   "term_weight": 0.08450980400142569
+  },
+  {
+   "label": "New York Times",
+   "term": "land",
+   "n": 1,
+   "term_weight": 0.08450980400142569
+  },
+  {
+   "label": "New York Times",
+   "term": "men",
+   "n": 1,
+   "term_weight": 0.05440680443502757
+  },
+  {
+   "label": "New York Times",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "New York Times",
+   "term": "plain",
+   "n": 1,
+   "term_weight": 0.08450980400142569
+  },
+  {
+   "label": "New York Times",
+   "term": "plant",
+   "n": 1,
+   "term_weight": 0.08450980400142569
+  },
+  {
+   "label": "New York Times",
+   "term": "rocks",
+   "n": 1,
+   "term_weight": 0.08450980400142569
+  },
+  {
+   "label": "New York Times",
+   "term": "walk",
+   "n": 1,
+   "term_weight": 0.03679767852945944
+  },
+  {
+   "label": "The Guardian",
+   "term": "3:56",
+   "n": 1,
+   "term_weight": 0.2112745100035642
+  },
+  {
+   "label": "The Guardian",
+   "term": "man",
+   "n": 1,
+   "term_weight": 0.06075951217157361
+  },
+  {
+   "label": "The Guardian",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "The Guardian",
+   "term": "step",
+   "n": 1,
+   "term_weight": 0.06075951217157361
+  },
+  {
+   "label": "Washington Post",
+   "term": "eagle",
+   "n": 1,
+   "term_weight": 0.16901960800285137
+  },
+  {
+   "label": "Washington Post",
+   "term": "landed",
+   "n": 1,
+   "term_weight": 0.16901960800285137
+  },
+  {
+   "label": "Washington Post",
+   "term": "men",
+   "n": 1,
+   "term_weight": 0.10881360887005515
+  },
+  {
+   "label": "Washington Post",
+   "term": "moon",
+   "n": 1,
+   "term_weight": 0.0
+  },
+  {
+   "label": "Washington Post",
+   "term": "walk",
+   "n": 1,
+   "term_weight": 0.07359535705891888
+  }
+ ],
+ "textnet_min1": {
+  "node_ids": [
+   "Boston Globe",
+   "Chicago Tribune",
+   "Houston Chronicle",
+   "Los Angeles Times",
+   "New York Times",
+   "The Guardian",
+   "Washington Post",
+   "3:56",
+   "aldrich",
+   "armstrong",
+   "astronauts",
+   "collect",
+   "eagle",
+   "flag",
+   "giant",
+   "land",
+   "landed",
+   "leap",
+   "man",
+   "mankind",
+   "men",
+   "moon",
+   "plain",
+   "plant",
+   "rocks",
+   "small",
+   "step",
+   "take",
+   "walk",
+   "walks"
+  ],
+  "node_types": [
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term"
+  ],
+  "edges": [
+   {
+    "s": "The Guardian",
+    "t": "3:56",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "aldrich",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "astronauts",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "collect",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Washington Post",
+    "t": "eagle",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "flag",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "giant",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "giant",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "land",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Washington Post",
+    "t": "landed",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "leap",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "leap",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Boston Globe",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "The Guardian",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "men",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Washington Post",
+    "t": "men",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "plain",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "plant",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "rocks",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "small",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "small",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "The Guardian",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "take",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "New York Times",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "Washington Post",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "Boston Globe",
+    "t": "walks",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   }
+  ]
+ },
+ "textnet_min2": {
+  "node_ids": [
+   "Boston Globe",
+   "Chicago Tribune",
+   "Houston Chronicle",
+   "Los Angeles Times",
+   "New York Times",
+   "The Guardian",
+   "Washington Post",
+   "armstrong",
+   "giant",
+   "leap",
+   "man",
+   "mankind",
+   "men",
+   "moon",
+   "small",
+   "step",
+   "walk"
+  ],
+  "node_types": [
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term"
+  ],
+  "edges": [
+   {
+    "s": "Chicago Tribune",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "giant",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "giant",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "leap",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "leap",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Boston Globe",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "The Guardian",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "men",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Washington Post",
+    "t": "men",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "small",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "small",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "The Guardian",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "New York Times",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "Washington Post",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   }
+  ]
+ },
+ "textnet_min1_connected": {
+  "node_ids": [
+   "Boston Globe",
+   "Chicago Tribune",
+   "Houston Chronicle",
+   "Los Angeles Times",
+   "New York Times",
+   "The Guardian",
+   "Washington Post",
+   "3:56",
+   "aldrich",
+   "armstrong",
+   "astronauts",
+   "collect",
+   "eagle",
+   "flag",
+   "giant",
+   "land",
+   "landed",
+   "leap",
+   "man",
+   "mankind",
+   "men",
+   "plain",
+   "plant",
+   "rocks",
+   "small",
+   "step",
+   "take",
+   "walk",
+   "walks"
+  ],
+  "node_types": [
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term"
+  ],
+  "edges": [
+   {
+    "s": "The Guardian",
+    "t": "3:56",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "aldrich",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "astronauts",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "collect",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Washington Post",
+    "t": "eagle",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "flag",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "giant",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "giant",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "land",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Washington Post",
+    "t": "landed",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "leap",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "leap",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Boston Globe",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "The Guardian",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "men",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Washington Post",
+    "t": "men",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "plain",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "plant",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "rocks",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "small",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "small",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "The Guardian",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "take",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "New York Times",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "Washington Post",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "Boston Globe",
+    "t": "walks",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   }
+  ]
+ },
+ "textnet_min1_weak_removed": {
+  "node_ids": [
+   "Boston Globe",
+   "Chicago Tribune",
+   "Houston Chronicle",
+   "Los Angeles Times",
+   "New York Times",
+   "The Guardian",
+   "Washington Post",
+   "3:56",
+   "aldrich",
+   "armstrong",
+   "astronauts",
+   "collect",
+   "eagle",
+   "flag",
+   "giant",
+   "land",
+   "landed",
+   "leap",
+   "man",
+   "mankind",
+   "men",
+   "moon",
+   "plain",
+   "plant",
+   "rocks",
+   "small",
+   "step",
+   "take",
+   "walk",
+   "walks"
+  ],
+  "node_types": [
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term"
+  ],
+  "edges": [
+   {
+    "s": "The Guardian",
+    "t": "3:56",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "aldrich",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "astronauts",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "collect",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Washington Post",
+    "t": "eagle",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "flag",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "giant",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "giant",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "land",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Washington Post",
+    "t": "landed",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "leap",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "leap",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Boston Globe",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "The Guardian",
+    "t": "man",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "men",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Washington Post",
+    "t": "men",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "New York Times",
+    "t": "plain",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "plant",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "New York Times",
+    "t": "rocks",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "small",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "small",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "The Guardian",
+    "t": "step",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "take",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "New York Times",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "Washington Post",
+    "t": "walk",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "Boston Globe",
+    "t": "walks",
+    "weight": 0.8450980400142568,
+    "cost": 1.0877934833666445
+   }
+  ]
+ },
+ "doc_projection": {
+  "node_ids": [
+   "Boston Globe",
+   "Chicago Tribune",
+   "Houston Chronicle",
+   "Los Angeles Times",
+   "New York Times",
+   "The Guardian",
+   "Washington Post"
+  ],
+  "node_types": [
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc"
+  ],
+  "edges": [
+   {
+    "s": "Boston Globe",
+    "t": "Houston Chronicle",
+    "weight": 0.0590674914419651,
+    "cost": 4.114582061767578
+   },
+   {
+    "s": "Boston Globe",
+    "t": "Los Angeles Times",
+    "weight": 0.0590674914419651,
+    "cost": 4.114582061767578
+   },
+   {
+    "s": "Boston Globe",
+    "t": "The Guardian",
+    "weight": 0.0590674914419651,
+    "cost": 4.114582061767578
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "Houston Chronicle",
+    "weight": 0.35507750511169434,
+    "cost": 1.6781796216964722
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "Los Angeles Times",
+    "weight": 0.9470975399017334,
+    "cost": 1.0275492668151855
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "The Guardian",
+    "weight": 0.0590674914419651,
+    "cost": 4.114582061767578
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "Los Angeles Times",
+    "weight": 0.41414502263069153,
+    "cost": 1.5539026260375977
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "The Guardian",
+    "weight": 0.1181349828839302,
+    "cost": 2.9094488620758057
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "The Guardian",
+    "weight": 0.1181349828839302,
+    "cost": 2.9094488620758057
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "New York Times",
+    "weight": 0.13540691137313843,
+    "cost": 2.717562675476074
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "Washington Post",
+    "weight": 0.13540691137313843,
+    "cost": 2.717562675476074
+   },
+   {
+    "s": "New York Times",
+    "t": "Washington Post",
+    "weight": 0.43141692876815796,
+    "cost": 1.5224794149398804
+   }
+  ]
+ },
+ "term_projection": {
+  "node_ids": [
+   "3:56",
+   "aldrich",
+   "armstrong",
+   "astronauts",
+   "collect",
+   "eagle",
+   "flag",
+   "giant",
+   "land",
+   "landed",
+   "leap",
+   "man",
+   "mankind",
+   "men",
+   "moon",
+   "plain",
+   "plant",
+   "rocks",
+   "small",
+   "step",
+   "take",
+   "walk",
+   "walks"
+  ],
+  "node_types": [
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term"
+  ],
+  "edges": [
+   {
+    "s": "3:56",
+    "t": "man",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "3:56",
+    "t": "step",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "aldrich",
+    "t": "armstrong",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "aldrich",
+    "t": "man",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "aldrich",
+    "t": "small",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "aldrich",
+    "t": "step",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "armstrong",
+    "t": "giant",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "armstrong",
+    "t": "leap",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "armstrong",
+    "t": "mankind",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "armstrong",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "armstrong",
+    "t": "take",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "armstrong",
+    "t": "man",
+    "weight": 0.13222923874855042,
+    "cost": 2.7500224113464355
+   },
+   {
+    "s": "armstrong",
+    "t": "small",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "astronauts",
+    "t": "collect",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "flag",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "land",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "astronauts",
+    "t": "plain",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "collect",
+    "t": "flag",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "land",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "collect",
+    "t": "plain",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "eagle",
+    "t": "landed",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "eagle",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "eagle",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "flag",
+    "t": "land",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "flag",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "flag",
+    "t": "plain",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "flag",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "flag",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "flag",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "giant",
+    "t": "leap",
+    "weight": 0.5920200347900391,
+    "cost": 1.299666166305542
+   },
+   {
+    "s": "giant",
+    "t": "mankind",
+    "weight": 0.5920200347900391,
+    "cost": 1.299666166305542
+   },
+   {
+    "s": "giant",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "giant",
+    "t": "take",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "giant",
+    "t": "man",
+    "weight": 0.13222923874855042,
+    "cost": 2.7500224113464355
+   },
+   {
+    "s": "giant",
+    "t": "small",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "giant",
+    "t": "walk",
+    "weight": 0.20020440220832825,
+    "cost": 2.234926223754883
+   },
+   {
+    "s": "land",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "land",
+    "t": "plain",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "land",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "land",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "land",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "landed",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "landed",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "leap",
+    "t": "mankind",
+    "weight": 0.5920200347900391,
+    "cost": 1.299666166305542
+   },
+   {
+    "s": "leap",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "leap",
+    "t": "take",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "leap",
+    "t": "man",
+    "weight": 0.13222923874855042,
+    "cost": 2.7500224113464355
+   },
+   {
+    "s": "leap",
+    "t": "small",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "leap",
+    "t": "walk",
+    "weight": 0.20020440220832825,
+    "cost": 2.234926223754883
+   },
+   {
+    "s": "man",
+    "t": "walks",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "man",
+    "t": "small",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "man",
+    "t": "step",
+    "weight": 0.1772024780511856,
+    "cost": 2.3755550384521484
+   },
+   {
+    "s": "man",
+    "t": "mankind",
+    "weight": 0.13222923874855042,
+    "cost": 2.7500224113464355
+   },
+   {
+    "s": "man",
+    "t": "walk",
+    "weight": 0.08943235874176025,
+    "cost": 3.3438949584960938
+   },
+   {
+    "s": "mankind",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "mankind",
+    "t": "take",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "mankind",
+    "t": "small",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "mankind",
+    "t": "walk",
+    "weight": 0.20020440220832825,
+    "cost": 2.234926223754883
+   },
+   {
+    "s": "men",
+    "t": "plain",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "men",
+    "t": "plant",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "men",
+    "t": "rocks",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "men",
+    "t": "walk",
+    "weight": 0.4004088044166565,
+    "cost": 1.5803314447402954
+   },
+   {
+    "s": "plain",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "plain",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "plain",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "plant",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "plant",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "rocks",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "small",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "small",
+    "t": "walk",
+    "weight": 0.20020440220832825,
+    "cost": 2.234926223754883
+   },
+   {
+    "s": "step",
+    "t": "take",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "step",
+    "t": "walk",
+    "weight": 0.08943235874176025,
+    "cost": 3.3438949584960938
+   }
+  ]
+ },
+ "doc_betweenness": {
+  "Boston Globe": 0.0,
+  "Chicago Tribune": 0.0,
+  "Houston Chronicle": 0.0,
+  "Los Angeles Times": 10.0,
+  "New York Times": 0.0,
+  "The Guardian": 0.0,
+  "Washington Post": 0.0
+ },
+ "doc_closeness": {
+  "Boston Globe": 0.19261533982272316,
+  "Chicago Tribune": 0.3112827187053309,
+  "Houston Chronicle": 0.31916516988514404,
+  "Los Angeles Times": 0.39892003921129565,
+  "New York Times": 0.24275993175027755,
+  "The Guardian": 0.23881071319222058,
+  "Washington Post": 0.24275993175027755
+ },
+ "doc_harmonic": {
+  "Boston Globe": 0.20271998082671583,
+  "Chicago Tribune": 0.42526251123165,
+  "Houston Chronicle": 0.38239898239782344,
+  "Los Angeles Times": 0.48990494335748214,
+  "New York Times": 0.30833461460552736,
+  "The Guardian": 0.25664709108801087,
+  "Washington Post": 0.30833461460552736
+ },
+ "doc_eigenvector": {
+  "Boston Globe": 0.08746635572048121,
+  "Chicago Tribune": 0.9543186367539224,
+  "Houston Chronicle": 0.6310075065907091,
+  "Los Angeles Times": 1.0,
+  "New York Times": 0.16748161739185596,
+  "The Guardian": 0.20502751711399037,
+  "Washington Post": 0.1674816173918559
+ },
+ "doc_pagerank": {
+  "Boston Globe": 0.04841423725517082,
+  "Chicago Tribune": 0.20924470457516148,
+  "Houston Chronicle": 0.15829814139677692,
+  "Los Angeles Times": 0.28462664498337586,
+  "New York Times": 0.11198023560357069,
+  "The Guardian": 0.07545580058237358,
+  "Washington Post": 0.11198023560357069
+ },
+ "doc_spanning": {
+  "Boston Globe": 0.5428692361009143,
+  "Chicago Tribune": 0.0883619100356011,
+  "Houston Chronicle": 0.062245975726312026,
+  "Los Angeles Times": -2.2128217295979593,
+  "New York Times": 0.5742238756851253,
+  "The Guardian": 0.3708968563648826,
+  "Washington Post": 0.5742238756851253
+ },
+ "doc_degree": {
+  "Boston Globe": 3,
+  "Chicago Tribune": 3,
+  "Houston Chronicle": 4,
+  "Los Angeles Times": 6,
+  "New York Times": 2,
+  "The Guardian": 4,
+  "Washington Post": 2
+ },
+ "doc_strength": {
+  "Boston Globe": 0.1772024743258953,
+  "Chicago Tribune": 1.3612425364553928,
+  "Houston Chronicle": 0.9464250020682812,
+  "Los Angeles Times": 1.809258859604597,
+  "New York Times": 0.5668238401412964,
+  "The Guardian": 0.3544049486517906,
+  "Washington Post": 0.5668238401412964
+ },
+ "term_betweenness": {
+  "3:56": 0.0,
+  "aldrich": 0.0,
+  "armstrong": 3.25,
+  "astronauts": 0.0,
+  "collect": 0.0,
+  "eagle": 0.0,
+  "flag": 0.0,
+  "giant": 7.166666666666666,
+  "land": 0.0,
+  "landed": 0.0,
+  "leap": 7.166666666666666,
+  "man": 26.5,
+  "mankind": 7.166666666666666,
+  "men": 14.0,
+  "moon": 0.0,
+  "plain": 0.0,
+  "plant": 0.0,
+  "rocks": 0.0,
+  "small": 15.25,
+  "step": 11.5,
+  "take": 0.0,
+  "walk": 110.0,
+  "walks": 0.0
+ },
+ "term_pagerank": {
+  "3:56": 0.015277277016157791,
+  "aldrich": 0.031426424439599844,
+  "armstrong": 0.051637395810800145,
+  "astronauts": 0.053531428544724764,
+  "collect": 0.05353142854472477,
+  "eagle": 0.025315603851379685,
+  "flag": 0.053531428544724764,
+  "giant": 0.054766407431774605,
+  "land": 0.05353142854472475,
+  "landed": 0.025315603851379685,
+  "leap": 0.0547664074317746,
+  "man": 0.04493721124587651,
+  "mankind": 0.054766407431774605,
+  "men": 0.05366423490387096,
+  "moon": 0.006772009029345373,
+  "plain": 0.053531428544724764,
+  "plant": 0.053531428544724764,
+  "rocks": 0.053531428544724764,
+  "small": 0.04904549410159613,
+  "step": 0.04831056371018922,
+  "take": 0.041335978318288225,
+  "walk": 0.05649055160671632,
+  "walks": 0.01145243000640297
+ },
+ "bipartite_HITS": {
+  "Boston Globe": 0.03060569624970892,
+  "Chicago Tribune": 0.06639134242999643,
+  "Houston Chronicle": 0.04944869917352868,
+  "Los Angeles Times": 0.07963595757825537,
+  "New York Times": 0.6295609127845352,
+  "The Guardian": 0.03362001793750086,
+  "Washington Post": 0.11073737384647463,
+  "3:56": 0.006659034669971753,
+  "aldrich": 0.00912737789041478,
+  "armstrong": 0.013045989386908718,
+  "astronauts": 0.0995999233877314,
+  "collect": 0.0995999233877314,
+  "eagle": 0.01868595668555339,
+  "flag": 0.0995999233877314,
+  "giant": 0.016076773619814553,
+  "land": 0.0995999233877314,
+  "landed": 0.01868595668555339,
+  "leap": 0.016076773619814553,
+  "man": 0.010085704191050312,
+  "mankind": 0.016076773619814553,
+  "men": 0.0757444047372299,
+  "moon": 0.0014159077646640635,
+  "plain": 0.0995999233877314,
+  "plant": 0.0995999233877314,
+  "rocks": 0.0995999233877314,
+  "small": 0.014375870085148913,
+  "step": 0.011690549322605983,
+  "take": 0.011769382430703171,
+  "walk": 0.057095107162431595,
+  "walks": 0.006188974414200689
+ },
+ "bipartite_CoHITS": {
+  "Boston Globe": 0.08994070493534094,
+  "Chicago Tribune": 0.15307122883716184,
+  "Houston Chronicle": 0.12744377049026978,
+  "Los Angeles Times": 0.1450913523449167,
+  "New York Times": 0.24848589308865926,
+  "The Guardian": 0.09310885465043942,
+  "Washington Post": 0.12289301594370339,
+  "3:56": 0.05676101646604345,
+  "aldrich": 0.04435785404818411,
+  "armstrong": 0.05256302222138798,
+  "astronauts": 0.03266745522959223,
+  "collect": 0.03266745522959223,
+  "eagle": 0.0404477539510133,
+  "flag": 0.03266745522959223,
+  "giant": 0.050344737018425983,
+  "land": 0.03266745522959223,
+  "landed": 0.0404477539510133,
+  "leap": 0.050344737018425983,
+  "man": 0.05881487656302889,
+  "mankind": 0.050344737018425983,
+  "men": 0.0451954877545416,
+  "moon": 0.006521739130434783,
+  "plain": 0.03266745522959223,
+  "plant": 0.03266745522959223,
+  "rocks": 0.03266745522959223,
+  "small": 0.05302069163107673,
+  "step": 0.05142691890682648,
+  "take": 0.04020130778195585,
+  "walk": 0.04765293719990399,
+  "walks": 0.06589090070254398
+ },
+ "bipartite_BGRM": {
+  "Boston Globe": 0.08788290512287995,
+  "Chicago Tribune": 0.03596888469583456,
+  "Houston Chronicle": 0.040974331134216474,
+  "Los Angeles Times": 0.036920428041361045,
+  "New York Times": 0.032156032254040526,
+  "The Guardian": 0.060531978026393735,
+  "Washington Post": 0.03784665700626552,
+  "3:56": 0.045167581275996516,
+  "aldrich": 0.020916673221518543,
+  "armstrong": 0.0184019954539069,
+  "astronauts": 0.010524915885131308,
+  "collect": 0.010524915885131308,
+  "eagle": 0.018884013608055465,
+  "flag": 0.010524915885131308,
+  "giant": 0.01638230956264253,
+  "land": 0.010524915885131308,
+  "landed": 0.018884013608055465,
+  "leap": 0.01638230956264253,
+  "man": 0.0395228342619328,
+  "mankind": 0.01638230956264253,
+  "men": 0.014704464746593386,
+  "moon": 0.006521739130434783,
+  "plain": 0.010524915885131308,
+  "plant": 0.010524915885131308,
+  "rocks": 0.010524915885131308,
+  "small": 0.018896987330254175,
+  "step": 0.024712218405700027,
+  "take": 0.015887317686295255,
+  "walk": 0.015428743644058858,
+  "walks": 0.07512978111122637
+ },
+ "bipartite_BiRank": {
+  "Boston Globe": 0.09212479450433932,
+  "Chicago Tribune": 0.11752805048199401,
+  "Houston Chronicle": 0.1080524996150526,
+  "Los Angeles Times": 0.11441223087982987,
+  "New York Times": 0.13901514493654013,
+  "The Guardian": 0.09326796282958615,
+  "Washington Post": 0.10390185220364266,
+  "3:56": 0.06969257580280519,
+  "aldrich": 0.0608086127167628,
+  "armstrong": 0.06616254217020172,
+  "astronauts": 0.04809624907274537,
+  "collect": 0.04809624907274537,
+  "eagle": 0.05685425915570015,
+  "flag": 0.04809624907274537,
+  "giant": 0.06450257500339678,
+  "land": 0.04809624907274537,
+  "landed": 0.05685425915570015,
+  "leap": 0.06450257500339678,
+  "man": 0.0702929440108596,
+  "mankind": 0.06450257500339678,
+  "men": 0.05866603364179562,
+  "moon": 0.006521739130434783,
+  "plain": 0.04809624907274537,
+  "plant": 0.04809624907274537,
+  "rocks": 0.04809624907274537,
+  "small": 0.06646208100169079,
+  "step": 0.06541812571495688,
+  "take": 0.057354881523456205,
+  "walk": 0.06110325757283672,
+  "walks": 0.07553534039366569
+ },
+ "bipartite_cc": {
+  "Boston Globe": 0.18055555555555555,
+  "Chicago Tribune": 0.2638888888888889,
+  "Houston Chronicle": 0.2638888888888889,
+  "Los Angeles Times": 0.2199074074074074,
+  "New York Times": 0.12424242424242424,
+  "The Guardian": 0.23958333333333331,
+  "Washington Post": 0.14090909090909093,
+  "3:56": 0.25,
+  "aldrich": 0.375,
+  "armstrong": 0.37916666666666665,
+  "astronauts": 0.8541666666666666,
+  "collect": 0.8541666666666666,
+  "eagle": 0.611111111111111,
+  "flag": 0.8541666666666666,
+  "giant": 0.5145833333333334,
+  "land": 0.8541666666666666,
+  "landed": 0.611111111111111,
+  "leap": 0.5145833333333334,
+  "man": 0.2816666666666667,
+  "mankind": 0.5145833333333334,
+  "men": 0.5166666666666667,
+  "moon": 0.0,
+  "plain": 0.8541666666666666,
+  "plant": 0.8541666666666666,
+  "rocks": 0.8541666666666666,
+  "small": 0.38541666666666663,
+  "step": 0.40166666666666667,
+  "take": 0.45,
+  "walk": 0.31250000000000006,
+  "walks": 0.25
+ },
+ "term_disparity_alphas": [
+  {
+   "s": "3:56",
+   "t": "man",
+   "alpha": 0.3083674983789434
+  },
+  {
+   "s": "3:56",
+   "t": "step",
+   "alpha": 0.4148075768473529
+  },
+  {
+   "s": "aldrich",
+   "t": "armstrong",
+   "alpha": 0.24111688787780539
+  },
+  {
+   "s": "aldrich",
+   "t": "man",
+   "alpha": 0.3083674983789434
+  },
+  {
+   "s": "aldrich",
+   "t": "small",
+   "alpha": 0.2214309269353708
+  },
+  {
+   "s": "aldrich",
+   "t": "step",
+   "alpha": 0.4148075768473529
+  },
+  {
+   "s": "armstrong",
+   "t": "giant",
+   "alpha": 0.41394037076672374
+  },
+  {
+   "s": "armstrong",
+   "t": "leap",
+   "alpha": 0.41394037076672374
+  },
+  {
+   "s": "armstrong",
+   "t": "mankind",
+   "alpha": 0.41394037076672374
+  },
+  {
+   "s": "armstrong",
+   "t": "step",
+   "alpha": 0.3167038200215786
+  },
+  {
+   "s": "armstrong",
+   "t": "take",
+   "alpha": 0.24111688787780539
+  },
+  {
+   "s": "armstrong",
+   "t": "man",
+   "alpha": 0.4773267349922099
+  },
+  {
+   "s": "armstrong",
+   "t": "small",
+   "alpha": 0.3935028973093252
+  },
+  {
+   "s": "astronauts",
+   "t": "collect",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "astronauts",
+   "t": "flag",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "astronauts",
+   "t": "land",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "astronauts",
+   "t": "men",
+   "alpha": 0.3823808357282622
+  },
+  {
+   "s": "astronauts",
+   "t": "plain",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "astronauts",
+   "t": "plant",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "astronauts",
+   "t": "rocks",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "astronauts",
+   "t": "walk",
+   "alpha": 0.31349886818786366
+  },
+  {
+   "s": "collect",
+   "t": "flag",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "collect",
+   "t": "land",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "collect",
+   "t": "men",
+   "alpha": 0.3823808357282622
+  },
+  {
+   "s": "collect",
+   "t": "plain",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "collect",
+   "t": "plant",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "collect",
+   "t": "rocks",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "collect",
+   "t": "walk",
+   "alpha": 0.31349886818786366
+  },
+  {
+   "s": "eagle",
+   "t": "landed",
+   "alpha": 0.2694128118646555
+  },
+  {
+   "s": "eagle",
+   "t": "men",
+   "alpha": 0.3823808357282622
+  },
+  {
+   "s": "eagle",
+   "t": "walk",
+   "alpha": 0.31349886818786366
+  },
+  {
+   "s": "flag",
+   "t": "land",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "flag",
+   "t": "men",
+   "alpha": 0.3823808357282622
+  },
+  {
+   "s": "flag",
+   "t": "plain",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "flag",
+   "t": "plant",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "flag",
+   "t": "rocks",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "flag",
+   "t": "walk",
+   "alpha": 0.31349886818786366
+  },
+  {
+   "s": "giant",
+   "t": "leap",
+   "alpha": 0.19376127027512546
+  },
+  {
+   "s": "giant",
+   "t": "mankind",
+   "alpha": 0.19376127027512546
+  },
+  {
+   "s": "giant",
+   "t": "step",
+   "alpha": 0.3167038200215786
+  },
+  {
+   "s": "giant",
+   "t": "take",
+   "alpha": 0.2894494326677043
+  },
+  {
+   "s": "giant",
+   "t": "man",
+   "alpha": 0.4773267349922099
+  },
+  {
+   "s": "giant",
+   "t": "small",
+   "alpha": 0.3935028973093252
+  },
+  {
+   "s": "giant",
+   "t": "walk",
+   "alpha": 0.4788278499848645
+  },
+  {
+   "s": "land",
+   "t": "men",
+   "alpha": 0.3823808357282622
+  },
+  {
+   "s": "land",
+   "t": "plain",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "land",
+   "t": "plant",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "land",
+   "t": "rocks",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "land",
+   "t": "walk",
+   "alpha": 0.31349886818786366
+  },
+  {
+   "s": "landed",
+   "t": "men",
+   "alpha": 0.3823808357282622
+  },
+  {
+   "s": "landed",
+   "t": "walk",
+   "alpha": 0.31349886818786366
+  },
+  {
+   "s": "leap",
+   "t": "mankind",
+   "alpha": 0.19376127027512546
+  },
+  {
+   "s": "leap",
+   "t": "step",
+   "alpha": 0.3167038200215786
+  },
+  {
+   "s": "leap",
+   "t": "take",
+   "alpha": 0.2894494326677043
+  },
+  {
+   "s": "leap",
+   "t": "man",
+   "alpha": 0.4773267349922099
+  },
+  {
+   "s": "leap",
+   "t": "small",
+   "alpha": 0.3935028973093252
+  },
+  {
+   "s": "leap",
+   "t": "walk",
+   "alpha": 0.4788278499848645
+  },
+  {
+   "s": "man",
+   "t": "walks",
+   "alpha": 0.3083674983789434
+  },
+  {
+   "s": "man",
+   "t": "small",
+   "alpha": 0.21323418148342577
+  },
+  {
+   "s": "man",
+   "t": "step",
+   "alpha": 0.3658230624230441
+  },
+  {
+   "s": "man",
+   "t": "mankind",
+   "alpha": 0.4773267349922099
+  },
+  {
+   "s": "man",
+   "t": "walk",
+   "alpha": 0.6104994668684535
+  },
+  {
+   "s": "mankind",
+   "t": "step",
+   "alpha": 0.3167038200215786
+  },
+  {
+   "s": "mankind",
+   "t": "take",
+   "alpha": 0.2894494326677043
+  },
+  {
+   "s": "mankind",
+   "t": "small",
+   "alpha": 0.3935028973093252
+  },
+  {
+   "s": "mankind",
+   "t": "walk",
+   "alpha": 0.4788278499848645
+  },
+  {
+   "s": "men",
+   "t": "plain",
+   "alpha": 0.3823808357282622
+  },
+  {
+   "s": "men",
+   "t": "plant",
+   "alpha": 0.3823808357282622
+  },
+  {
+   "s": "men",
+   "t": "rocks",
+   "alpha": 0.3823808357282622
+  },
+  {
+   "s": "men",
+   "t": "walk",
+   "alpha": 0.22072073347308907
+  },
+  {
+   "s": "plain",
+   "t": "plant",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "plain",
+   "t": "rocks",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "plain",
+   "t": "walk",
+   "alpha": 0.31349886818786366
+  },
+  {
+   "s": "plant",
+   "t": "rocks",
+   "alpha": 0.3443792477256624
+  },
+  {
+   "s": "plant",
+   "t": "walk",
+   "alpha": 0.31349886818786366
+  },
+  {
+   "s": "rocks",
+   "t": "walk",
+   "alpha": 0.31349886818786366
+  },
+  {
+   "s": "small",
+   "t": "step",
+   "alpha": 0.3167038200215786
+  },
+  {
+   "s": "small",
+   "t": "walk",
+   "alpha": 0.4788278499848645
+  },
+  {
+   "s": "step",
+   "t": "take",
+   "alpha": 0.4148075768473529
+  },
+  {
+   "s": "step",
+   "t": "walk",
+   "alpha": 0.6889257092804123
+  }
+ ],
+ "doc_fixed_membership": [
+  0,
+  1,
+  0,
+  1,
+  0,
+  1,
+  0
+ ],
+ "doc_modularity_fixed": 0.03450710388359307,
+ "doc_cluster_strength_fixed": {
+  "Boston Globe": 0.0590674914419651,
+  "Chicago Tribune": 1.0061650313436985,
+  "Houston Chronicle": 0.0590674914419651,
+  "Los Angeles Times": 1.0652325227856636,
+  "New York Times": 0.43141692876815796,
+  "The Guardian": 0.1772024743258953,
+  "Washington Post": 0.43141692876815796
+ },
+ "doc_cluster_local_cc_fixed": {
+  "Boston Globe": null,
+  "Chicago Tribune": 1.0,
+  "Houston Chronicle": null,
+  "Los Angeles Times": 1.0,
+  "New York Times": null,
+  "The Guardian": 1.0,
+  "Washington Post": null
+ },
+ "term_alpha_cut_05": {
+  "node_ids": [
+   "3:56",
+   "aldrich",
+   "armstrong",
+   "astronauts",
+   "collect",
+   "eagle",
+   "flag",
+   "giant",
+   "land",
+   "landed",
+   "leap",
+   "man",
+   "mankind",
+   "men",
+   "plain",
+   "plant",
+   "rocks",
+   "small",
+   "step",
+   "take",
+   "walk",
+   "walks"
+  ],
+  "node_types": [
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term"
+  ],
+  "edges": [
+   {
+    "s": "3:56",
+    "t": "man",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "3:56",
+    "t": "step",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "aldrich",
+    "t": "armstrong",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "aldrich",
+    "t": "man",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "aldrich",
+    "t": "small",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "aldrich",
+    "t": "step",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "armstrong",
+    "t": "giant",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "armstrong",
+    "t": "leap",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "armstrong",
+    "t": "mankind",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "armstrong",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "armstrong",
+    "t": "take",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "armstrong",
+    "t": "man",
+    "weight": 0.13222923874855042,
+    "cost": 2.7500224113464355
+   },
+   {
+    "s": "armstrong",
+    "t": "small",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "astronauts",
+    "t": "collect",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "flag",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "land",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "astronauts",
+    "t": "plain",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "astronauts",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "collect",
+    "t": "flag",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "land",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "collect",
+    "t": "plain",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "collect",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "eagle",
+    "t": "landed",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "eagle",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "eagle",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "flag",
+    "t": "land",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "flag",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "flag",
+    "t": "plain",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "flag",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "flag",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "flag",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "giant",
+    "t": "leap",
+    "weight": 0.5920200347900391,
+    "cost": 1.299666166305542
+   },
+   {
+    "s": "giant",
+    "t": "mankind",
+    "weight": 0.5920200347900391,
+    "cost": 1.299666166305542
+   },
+   {
+    "s": "giant",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "giant",
+    "t": "take",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "giant",
+    "t": "man",
+    "weight": 0.13222923874855042,
+    "cost": 2.7500224113464355
+   },
+   {
+    "s": "giant",
+    "t": "small",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "giant",
+    "t": "walk",
+    "weight": 0.20020440220832825,
+    "cost": 2.234926223754883
+   },
+   {
+    "s": "land",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "land",
+    "t": "plain",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "land",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "land",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "land",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "landed",
+    "t": "men",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "landed",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "leap",
+    "t": "mankind",
+    "weight": 0.5920200347900391,
+    "cost": 1.299666166305542
+   },
+   {
+    "s": "leap",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "leap",
+    "t": "take",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "leap",
+    "t": "man",
+    "weight": 0.13222923874855042,
+    "cost": 2.7500224113464355
+   },
+   {
+    "s": "leap",
+    "t": "small",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "leap",
+    "t": "walk",
+    "weight": 0.20020440220832825,
+    "cost": 2.234926223754883
+   },
+   {
+    "s": "man",
+    "t": "walks",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   },
+   {
+    "s": "man",
+    "t": "small",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "man",
+    "t": "step",
+    "weight": 0.1772024780511856,
+    "cost": 2.3755550384521484
+   },
+   {
+    "s": "man",
+    "t": "mankind",
+    "weight": 0.13222923874855042,
+    "cost": 2.7500224113464355
+   },
+   {
+    "s": "mankind",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "mankind",
+    "t": "take",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "mankind",
+    "t": "small",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "mankind",
+    "t": "walk",
+    "weight": 0.20020440220832825,
+    "cost": 2.234926223754883
+   },
+   {
+    "s": "men",
+    "t": "plain",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "men",
+    "t": "plant",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "men",
+    "t": "rocks",
+    "weight": 0.45979082584381104,
+    "cost": 1.4747549295425415
+   },
+   {
+    "s": "men",
+    "t": "walk",
+    "weight": 0.4004088044166565,
+    "cost": 1.5803314447402954
+   },
+   {
+    "s": "plain",
+    "t": "plant",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "plain",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "plain",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "plant",
+    "t": "rocks",
+    "weight": 0.714190661907196,
+    "cost": 1.183294653892517
+   },
+   {
+    "s": "plant",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "rocks",
+    "t": "walk",
+    "weight": 0.31097644567489624,
+    "cost": 1.7932311296463013
+   },
+   {
+    "s": "small",
+    "t": "step",
+    "weight": 0.26445847749710083,
+    "cost": 1.9445594549179077
+   },
+   {
+    "s": "small",
+    "t": "walk",
+    "weight": 0.20020440220832825,
+    "cost": 2.234926223754883
+   },
+   {
+    "s": "step",
+    "t": "take",
+    "weight": 0.20539097487926483,
+    "cost": 2.2065274715423584
+   }
+  ]
+ },
+ "np_textnet": {
+  "node_ids": [
+   "Boston Globe",
+   "Chicago Tribune",
+   "Houston Chronicle",
+   "Los Angeles Times",
+   "New York Times",
+   "The Guardian",
+   "Washington Post",
+   "armstrong",
+   "man",
+   "mankind",
+   "moon",
+   "one small step",
+   "the moon"
+  ],
+  "node_types": [
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term",
+   "term"
+  ],
+  "edges": [
+   {
+    "s": "Chicago Tribune",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "armstrong",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "man",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "man",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "mankind",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Boston Globe",
+    "t": "moon",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "moon",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "moon",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "New York Times",
+    "t": "moon",
+    "weight": 0.24303804868629444,
+    "cost": 2.028443265285537
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "one small step",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "one small step",
+    "weight": 0.5440680443502757,
+    "cost": 1.3557305755930176
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "the moon",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "The Guardian",
+    "t": "the moon",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   },
+   {
+    "s": "Washington Post",
+    "t": "the moon",
+    "weight": 0.36797678529459443,
+    "cost": 1.6485031809341248
+   }
+  ]
+ },
+ "np_doc_projection": {
+  "node_ids": [
+   "Boston Globe",
+   "Chicago Tribune",
+   "Houston Chronicle",
+   "Los Angeles Times",
+   "New York Times",
+   "The Guardian",
+   "Washington Post"
+  ],
+  "node_types": [
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc",
+   "doc"
+  ],
+  "edges": [
+   {
+    "s": "Boston Globe",
+    "t": "Chicago Tribune",
+    "weight": 0.0590674914419651,
+    "cost": 4.114582061767578
+   },
+   {
+    "s": "Boston Globe",
+    "t": "Los Angeles Times",
+    "weight": 0.0590674914419651,
+    "cost": 4.114582061767578
+   },
+   {
+    "s": "Boston Globe",
+    "t": "New York Times",
+    "weight": 0.0590674914419651,
+    "cost": 4.114582061767578
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "Houston Chronicle",
+    "weight": 0.29601001739501953,
+    "cost": 1.8380054235458374
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "Los Angeles Times",
+    "weight": 0.35507750511169434,
+    "cost": 1.6781796216964722
+   },
+   {
+    "s": "Chicago Tribune",
+    "t": "New York Times",
+    "weight": 0.0590674914419651,
+    "cost": 4.114582061767578
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "Los Angeles Times",
+    "weight": 0.5920200347900391,
+    "cost": 1.299666166305542
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "The Guardian",
+    "weight": 0.13540691137313843,
+    "cost": 2.717562675476074
+   },
+   {
+    "s": "Houston Chronicle",
+    "t": "Washington Post",
+    "weight": 0.13540691137313843,
+    "cost": 2.717562675476074
+   },
+   {
+    "s": "Los Angeles Times",
+    "t": "New York Times",
+    "weight": 0.0590674914419651,
+    "cost": 4.114582061767578
+   },
+   {
+    "s": "The Guardian",
+    "t": "Washington Post",
+    "weight": 0.13540691137313843,
+    "cost": 2.717562675476074
+   }
+  ]
+ },
+ "np_crossprod": {
+  "index": [
+   "Boston Globe",
+   "Chicago Tribune",
+   "Houston Chronicle",
+   "Los Angeles Times",
+   "New York Times",
+   "The Guardian",
+   "Washington Post"
+  ],
+  "values": [
+   [
+    0.0,
+    0.05906749310924163,
+    0.0,
+    0.05906749310924163,
+    0.05906749310924163,
+    0.0,
+    0.0
+   ],
+   [
+    0.05906749310924163,
+    0.0,
+    0.29601003688313354,
+    0.3550775299923752,
+    0.05906749310924163,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.29601003688313354,
+    0.0,
+    0.5920200737662671,
+    0.0,
+    0.13540691451574405,
+    0.13540691451574405
+   ],
+   [
+    0.05906749310924163,
+    0.3550775299923752,
+    0.5920200737662671,
+    0.0,
+    0.05906749310924163,
+    0.0,
+    0.0
+   ],
+   [
+    0.05906749310924163,
+    0.05906749310924163,
+    0.0,
+    0.05906749310924163,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.13540691451574405,
+    0.0,
+    0.0,
+    0.0,
+    0.13540691451574405
+   ],
+   [
+    0.0,
+    0.0,
+    0.13540691451574405,
+    0.0,
+    0.0,
+    0.13540691451574405,
+    0.0
+   ]
+  ]
+ }
+}
