@@ -43,6 +43,11 @@ default = ["persistence", "parallel"]
 persistence = ["dep:rusqlite"]
 # Across-document NLP parallelism via rayon (no threads in plugin WASM).
 parallel = ["dep:rayon"]
+# Drop the ~5.3MB blank-language table (data/blank_langs.json) from the binary.
+# The 74 non-English `spacy.blank(lang)` pipelines become unavailable; the
+# trained English pipeline (en_core_web_sm) is unaffected. For size-constrained
+# builds (e.g. the Obsidian WASM plugin).
+english-only = []
 
 [dev-dependencies]
 approx = "0.5"

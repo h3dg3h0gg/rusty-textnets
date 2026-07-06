@@ -211,11 +211,21 @@ static BLANK_LANGS: OnceLock<std::sync::Mutex<HashMap<String, &'static BlankLang
 
 fn blank_raw() -> &'static serde_json::Value {
     BLANK_RAW.get_or_init(|| {
-        serde_json::from_str(include_str!(concat!(
-            env!("CARGO_MANIFEST_DIR"),
-            "/data/blank_langs.json"
-        )))
-        .expect("parse blank_langs.json")
+        // With `english-only`, the 5.3MB blank-language table is not embedded;
+        // no `spacy.blank(lang)` pipelines are available (English's trained
+        // pipeline does not use them).
+        #[cfg(feature = "english-only")]
+        {
+            serde_json::Value::Object(serde_json::Map::new())
+        }
+        #[cfg(not(feature = "english-only"))]
+        {
+            serde_json::from_str(include_str!(concat!(
+                env!("CARGO_MANIFEST_DIR"),
+                "/data/blank_langs.json"
+            )))
+            .expect("parse blank_langs.json")
+        }
     })
 }
 
