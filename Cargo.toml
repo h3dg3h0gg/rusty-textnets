@@ -6,8 +6,7 @@ rust-version = "1.85"
 authors = ["RustyTextnets contributors"]
 description = "A Rust port of the textnets library for automated text analysis with networks"
 license = "GPL-3.0-only"
-# TODO: point this at the public home of the Rust port before publishing.
-# repository = "https://github.com/OWNER/rusty-textnets"
+repository = "https://github.com/h3dg3h0gg/rusty-textnets"
 readme = "README.md"
 keywords = ["nlp", "text-analysis", "network-analysis", "tf-idf", "graph"]
 categories = ["science", "text-processing"]
